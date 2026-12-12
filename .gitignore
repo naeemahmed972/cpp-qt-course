@@ -1,0 +1,10 @@
+build/
+*.user
+*.user.*
+CMakeLists.txt.user*
+.qtcreator/
+compile_commands.json
+.cache/
+*.o
+*.a
+*.so
