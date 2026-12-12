@@ -53,4 +53,3 @@ Scores and weak spots are logged in [quizzes/README.md](quizzes/README.md).
 - **To learn properly in Module 02:** what `virtual` really does, virtual destructors, constructor initializer lists, when a class needs a copy constructor (rule of 3/5/0)
 - **To deepen in Module 03:** stack vs heap (lifetime, automatic cleanup), smart pointers (never used)
 - **Heard of but never used:** STL containers and algorithms, `auto`, lambdas, templates. Threads are new.
-- **Helps:** knows Python, so lessons can compare with Python lists, dicts and lambdas
