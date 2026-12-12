@@ -46,3 +46,11 @@ Scores and weak spots are logged in [quizzes/README.md](quizzes/README.md).
 
 ## Notes and weak spots
 (Write here what felt hard. We'll revisit these.)
+
+### From the self-assessment (week 1)
+- **Solid:** integer division, value vs reference parameters, dangling pointers, leaks and double delete, git, debugger
+- **Misconception to fix:** struct vs class (in C++ the only difference is default access, *not* value vs reference as in C#)
+- **To learn properly in Module 02:** what `virtual` really does, virtual destructors, constructor initializer lists, when a class needs a copy constructor (rule of 3/5/0)
+- **To deepen in Module 03:** stack vs heap (lifetime, automatic cleanup), smart pointers (never used)
+- **Heard of but never used:** STL containers and algorithms, `auto`, lambdas, templates. Threads are new.
+- **Helps:** knows Python, so lessons can compare with Python lists, dicts and lambdas
